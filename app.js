@@ -9,6 +9,8 @@ const PRODUCT_META=[
   ['MMON2504','assets/products/MMON2504.jpg'],['WMON2501','assets/products/WMON2501.jpg'],['MFRE2610','assets/products/MFRE2610.jpg'],['MFRE2607','assets/products/MFRE2607.jpg'],
   ['MATH2510','assets/products/MATH2510.jpg'],['MATH2608','assets/products/MATH2608.jpg'],['MATH2606','assets/products/MATH2606.jpg'],['WATH2506','assets/products/WATH2506.jpg'],['WATH2612','assets/products/WATH2612.jpg'],
   ['WATH2611','assets/products/WATH2611.jpg'],['WMON2603','assets/products/WMON2603.jpg'],['WSIE2602','assets/products/WSIE2602.jpg'],['WSIE2609','assets/products/WSIE2609.jpg'],
+  ['WATH2512','assets/products/WATH2512.jpg'],['WATH2601','assets/products/WATH2601.jpg'],
+  ['WFRE2604','assets/products/WFRE2604.jpg'],['WFRE2608','assets/products/WFRE2608.jpg'],['WMON2506','assets/products/WMON2506.jpg'],
   ['BATH2502','assets/products/BATH2502.jpg'],['LATH2502','assets/products/LATH2502.jpg']
 ];
 const IMAGE_MAP=Object.fromEntries(PRODUCT_META);
